@@ -1,0 +1,1 @@
+# requisitos-do-pc-para-jogos
